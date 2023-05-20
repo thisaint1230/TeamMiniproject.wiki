@@ -14,7 +14,7 @@
 - [이용 가이드](https://github.com/thisaint1230/TeamMiniproject/wiki/%EC%9D%B4%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
-### 3.협업
+### 3. 협업
 
 - [개발 일정](https://github.com/thisaint1230/TeamMiniproject/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
 - [함수 담당자](https://github.com/thisaint1230/TeamMiniproject/wiki/%ED%98%91%EC%97%85)
