@@ -22,5 +22,5 @@
 
 
 ### 4. 매뉴얼
-- [질문]()
+- [질문](https://github.com/thisaint1230/TeamMiniproject/wiki/%EC%A7%88%EB%AC%B8)
 - [회고]()
