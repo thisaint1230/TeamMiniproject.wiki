@@ -3,7 +3,7 @@
 ## 매일 매일 가계부를  작성해보세요!
 
 
-### 1. 주제 [1. 주제]
+### 1. 주제 [1. 주제](https://github.com/thisaint1230/TeamMiniproject/wiki/1.-%EC%A3%BC%EC%A0%9C)
 
 - 서비스 소개
 
