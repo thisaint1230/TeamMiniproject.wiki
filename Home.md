@@ -16,7 +16,7 @@
 
 ### 3.협업
 
-- [개발 일정]()
+- [개발 일정](https://github.com/thisaint1230/TeamMiniproject/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
 - [함수 담당자]()
 - [협업 도구]()
 
