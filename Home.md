@@ -8,7 +8,7 @@
 
 ### 1. 주제 
 
-- [서비스 소개](https://github.com/thisaint1230/TeamMiniproject/wiki/1.-%EC%A3%BC%EC%A0%9C)
+- [서비스 소개](https://github.com/thisaint1230/TeamMiniproject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)
 
 
 ### 2. 기능
