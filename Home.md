@@ -3,6 +3,8 @@
 ![2201_q702_018_s_m005_c12_family_budget_planning](https://github.com/thisaint1230/TeamMiniproject/assets/130903252/932c2a52-a610-4dec-9486-96edb79fec77)
 ### 매일 매일 가계부를  작성해보세요!
 
+<br>
+
 ## 목차
 
 ### 1. 주제 
