@@ -23,8 +23,8 @@
 
 
 ### 4. 매뉴얼
-- [질문](https://github.com/thisaint1230/TeamMiniproject/wiki/%EC%A7%88%EB%AC%B8)
-- [회고](https://github.com/thisaint1230/TeamMiniproject/wiki/%ED%9A%8C%EA%B3%A0)
+- [질문](https://github.com/thisaint1230/TeamMiniproject/wiki/%EB%A7%A4%EB%89%B4%EC%96%BC)
+- [회고](https://github.com/thisaint1230/TeamMiniproject/wiki/%EB%A7%A4%EB%89%B4%EC%96%BC)
 
 ### TEAM
 
